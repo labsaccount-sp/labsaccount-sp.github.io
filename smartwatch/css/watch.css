@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#1c1d26,#2b2d3c);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.watch {
+  width: 260px;
+  padding: 20px;
+  background: #000;
+  border-radius: 40px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+  border: 4px solid #111;
+}
+
+.screen {
+  width: 100%;
+  height: 260px;
+  background: #101010;
+  border-radius: 25px;
+  padding: 15px;
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.3s;
+}
+
+.light .screen {
+  background: #fff;
+  color: #000;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+button {
+  flex: 1;
+  margin: 0 4px;
+  padding: 10px;
+  background: #222;
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+button:active {
+  transform: scale(0.92);
+}
+
+.light button {
+  background: #ddd;
+  color: #000;
+}
+
+.menu-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, 1fr);
+  width: 100%;
+}
+
+.menu-item {
+  background: #1f1f1f;
+  padding: 20px 0;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.menu-item:hover {
+  background: #343434;
+  transform: scale(1.03);
+}
+
+.widget {
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.widget button {
+  width: 80%;
+  margin-top: 15px;
+}
